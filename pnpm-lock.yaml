@@ -198,6 +198,9 @@ importers:
       '@little-nebulae/error':
         specifier: 1.6.0
         version: 1.6.0(type-fest@6.0.3)
+      '@little-nebulae/log':
+        specifier: 0.5.0
+        version: 0.5.0(type-fest@6.0.3)
       '@little-nebulae/result':
         specifier: 1.6.1
         version: 1.6.1(@little-nebulae/error@1.6.0(type-fest@6.0.3))(type-fest@6.0.3)
@@ -277,6 +280,11 @@ packages:
 
   '@little-nebulae/error@1.6.0':
     resolution: {integrity: sha512-mIqk4C88/YCMULdVuEsd4h0NeRZ83ZzHt1s7ItHY3Yq8yTgOg0KBqUpWxLbjbwGqNlglS6adTno/2tljcE3HxQ==}
+    peerDependencies:
+      type-fest: ^6.0.0
+
+  '@little-nebulae/log@0.5.0':
+    resolution: {integrity: sha512-xeL+jEKxE2lXtewybOqHeHKg8MJHYdxZZUQZtXIyxm52DHR8bQ3DnX5VvHTatqBigB5z27spCoq4wI9p1b8Sgg==}
     peerDependencies:
       type-fest: ^6.0.0
 
@@ -1624,6 +1632,10 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@little-nebulae/error@1.6.0(type-fest@6.0.3)':
+    dependencies:
+      type-fest: 6.0.3
+
+  '@little-nebulae/log@0.5.0(type-fest@6.0.3)':
     dependencies:
       type-fest: 6.0.3
 

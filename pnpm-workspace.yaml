@@ -12,3 +12,6 @@ minimumReleaseAgeExclude:
 blockExoticSubdeps: true
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 1440
+permissions:
+  tsdown:
+    skills: false
